@@ -1,7 +1,7 @@
 # =============================================================================
 # SCRIPT R COMPLET - Analyse Multivariée de la Satisfaction des Passagers Aériens
 # =============================================================================
-# Auteur: [Nom Équipe]
+# Auteur: Maryem jbeli et sirine beajoui
 # Date: Mai 2026
 # Module: Méthodes Statistiques et Étude de Données
 # 
@@ -72,8 +72,8 @@ cat("=== Tous les packages sont chargés ===\n")
 # Placer les fichiers train.csv et test.csv dans le répertoire de travail
 
 # Chargement
-train <- read_csv("../data/train.csv", show_col_types = FALSE)
-test <- read_csv("../data/test.csv", show_col_types = FALSE)
+train <- read_csv("data/train.csv", show_col_types = FALSE)
+test <- read_csv("data/test.csv", show_col_types = FALSE)
 
 # Fusion des datasets
 df <- bind_rows(train, test)

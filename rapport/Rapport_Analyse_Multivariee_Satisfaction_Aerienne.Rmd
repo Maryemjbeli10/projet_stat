@@ -2,9 +2,15 @@
 title: "Analyse Multivariée de la Satisfaction des Passagers Aériens"
 subtitle: "Mini-Projet Méthodes Statistiques et Étude de Données"
 author: 
-  - "Équipe Projet"
+  - "Maryem jbeli et Sirine Bejaoui"
 date: "Mai 2026"
 output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+    number_sections: true
+    theme: flatly
   pdf_document:
     toc: true
     toc_depth: 3
@@ -12,12 +18,6 @@ output:
     fig_caption: true
     highlight: tango
     extra_dependencies: ["float", "booktabs", "longtable", "caption", "graphicx"]
-  html_document:
-    toc: true
-    toc_float: true
-    code_folding: show
-    number_sections: true
-    theme: flatly
 ---
 
 ```{r setup, include=FALSE}
